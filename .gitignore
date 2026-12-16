@@ -1,0 +1,5 @@
+/target
+/dist
+/tools/as-shim/target
+/tools/bin
+*.png
